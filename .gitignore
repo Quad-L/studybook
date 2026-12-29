@@ -1,0 +1,17 @@
+# 秘密（入れない）
+.env
+
+# Python（計算を確かめるときに使う）
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Excel が開いている間に作る一時ファイル
+~$*
+
+# エディタ・OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+# テキストファイルの改行コードを LF に統一する
+* text=auto eol=lf
+
+# 画像と PDF は、テキストとして扱わない
+*.png binary
+*.jpg binary
+*.pdf binary
