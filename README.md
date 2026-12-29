@@ -14,6 +14,7 @@ AI を使って、さまざまな分野を学ぶための学習帳。
 | `investing/` | 投資 |
 | `economics/` | 経済学（ミクロ、マクロ） |
 | `finance/` | 金融工学、数理ファイナンス |
+| `actuarial/` | 保険数学 |
 | `geopolitics/` | 地政学 |
 | `english/` | 英語（技術文書を読む） |
 
